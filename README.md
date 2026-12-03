@@ -8,6 +8,8 @@
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://elkenson.substack.com)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@elkenson)
 
+<img alt="" src="./assets/elkbot-banner.gif" width="750">
+
 </div>
 
 ## Mercury Desktop
@@ -15,8 +17,6 @@
 **Version-aware Android analysis.** Runs locally. Pull versions of an app from public stores (or drop in your own APKs), then see how its technologies, domains, hosts, endpoints and countries change from release to release.
 
 [![Mercury Desktop release](https://img.shields.io/github/v/release/elkenson/mercury-desktop-releases?include_prereleases&style=flat-square&label=Mercury%20Desktop)](https://github.com/elkenson/mercury-desktop-releases/releases/latest)
-
-<img alt="" src="./assets/elkbot-banner.gif" width="750">
 
 [![Mercury Desktop: picking app versions to download and analyze](./assets/mercury-example.png)](https://www.elkenson.com/mercury)
 
