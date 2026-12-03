@@ -8,8 +8,6 @@
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://elkenson.substack.com)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@elkenson)
 
-<img alt="" src="./assets/elkbot-banner-3.svg" width="750">
-
 </div>
 
 ## Mercury Desktop
