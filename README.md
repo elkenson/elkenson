@@ -26,4 +26,4 @@ Need to know what's really inside an app, a supplier or understand a market?
 
 © Elkenson. All rights reserved unless stated otherwise.
 
-<p align="center"><img alt="Elkbot saying hi" src="./assets/elkbot-hi.svg" width="104"><br><img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:19153D,60:24305C,100:1e5c3d" width="100%"></p>
+<p align="center"><img alt="Elkbot" src="https://raw.githubusercontent.com/elkenson/elkenson/main/assets/elkbot.svg" width="60"><br><img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:19153D,60:24305C,100:1e5c3d" width="100%"></p>
