@@ -2,6 +2,7 @@
 
 <a href="https://www.elkenson.com"><img alt="Elkenson" src="https://raw.githubusercontent.com/elkenson/elkenson/main/assets/header-behind.gif" width="752"></a><br>
 <a href="https://www.elkenson.com"><img alt="Research &amp; Intelligence on Foreign Software. You get what you inspect, not what you expect." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=5000&pause=1800&color=ECE8DC&background=19153D&center=true&vCenter=true&width=752&height=44&lines=you+get+what+you+inspect%2C+not+what+you+expect;Research+%26+Intelligence+on+Foreign+Software"></a>
+<img alt="" src="./assets/elkbot-banner.gif" width="750">
 
 [![elkenson.com](https://img.shields.io/badge/elkenson.com-19153D?style=flat-square&logo=safari&logoColor=white)](https://www.elkenson.com)
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://elkenson.substack.com)
