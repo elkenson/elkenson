@@ -17,8 +17,6 @@
 
 [![Mercury Desktop: picking app versions to download and analyze](./assets/mercury-example.png)](https://www.elkenson.com/mercury)
 
-<p align="center"><img alt="Elkbot walks through the Mercury Graph view" src="./assets/graph-walk.svg" width="600"></p>
-
 ## Contact
 
 Need to know what's really inside an app, a supplier or understand a market?
