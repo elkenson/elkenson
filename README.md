@@ -13,7 +13,7 @@
 
 **Version-aware Android analysis.** Runs locally. Pull versions of an app from public stores (or drop in your own APKs), then see how its technologies, domains, hosts, endpoints and countries change from release to release.
 
-[![Mercury Desktop release](https://img.shields.io/github/v/release/elkenson/mercury-desktop-releases?include_prereleases&style=flat-square&label=Mercury%20Desktop)](https://github.com/elkenson/mercury-desktop-releases/releases/latest)
+[![Mercury Desktop release](https://img.shields.io/github/v/release/elkenson/mercury-desktop-releases?include_prereleases&style=flat-square&label=Mercury%20Desktop)](https://github.com/elkenson/mercury-desktop-releases)
 
 [![Mercury Desktop: picking app versions to download and analyze](./assets/mercury-example.png)](https://www.elkenson.com/mercury)
 
